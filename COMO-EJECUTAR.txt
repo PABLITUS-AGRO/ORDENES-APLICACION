@@ -1,0 +1,74 @@
+═══════════════════════════════════════════════════════════════
+  CÓMO EJECUTAR LA APLICACIÓN - GUÍA RÁPIDA
+═══════════════════════════════════════════════════════════════
+
+PASO 1: CERRAR Y REABRIR LA TERMINAL
+─────────────────────────────────────
+Si acabas de instalar Node.js, NECESITAS:
+  1. Cerrar TODAS las ventanas de PowerShell/CMD abiertas
+  2. Abrir una NUEVA ventana de PowerShell o CMD
+  3. Navegar a la carpeta del proyecto
+
+¿Por qué? Porque las ventanas de terminal que estaban abiertas 
+antes de instalar Node.js no conocen el nuevo PATH.
+
+───────────────────────────────────────────────────────────────
+
+PASO 2: VERIFICAR QUE NODE.JS FUNCIONA
+───────────────────────────────────────
+En la NUEVA ventana de PowerShell, escribe:
+
+    node --version
+
+Deberías ver algo como: v20.11.0 (o similar)
+
+Si ves un error, cierra y abre otra ventana nueva.
+
+───────────────────────────────────────────────────────────────
+
+PASO 3: EJECUTAR LA APLICACIÓN
+───────────────────────────────
+
+OPCIÓN A - Usando el script (MÁS FÁCIL):
+  1. Haz doble clic en: iniciar.bat
+  2. El script hará todo automáticamente
+
+OPCIÓN B - Manualmente:
+  1. Abre PowerShell en la carpeta del proyecto
+  2. Escribe: npm install
+  3. Espera a que termine (primera vez puede tardar)
+  4. Escribe: npm run dev
+  5. Abre tu navegador en: http://localhost:3000
+
+───────────────────────────────────────────────────────────────
+
+SOLUCIÓN DE PROBLEMAS
+──────────────────────
+
+❌ "node no se reconoce"
+   → Cierra y abre una NUEVA ventana de PowerShell
+   → Si sigue sin funcionar, reinicia tu computadora
+
+❌ "npm no se reconoce"  
+   → Mismo problema, cierra y abre nueva ventana
+
+❌ El script dice que Node.js no está instalado
+   → Verifica que Node.js esté instalado:
+     - Ve a: https://nodejs.org/
+     - Descarga e instala la versión LTS
+     - Reinicia tu computadora si es necesario
+
+───────────────────────────────────────────────────────────────
+
+¿NECESITAS REINICIAR LA COMPUTADORA?
+─────────────────────────────────────
+Generalmente NO es necesario reiniciar, solo:
+  ✅ Cerrar y abrir nuevas ventanas de terminal
+  ✅ Si eso no funciona, entonces SÍ reinicia
+
+───────────────────────────────────────────────────────────────
+
+¡LISTO! Una vez que funcione, la aplicación se abrirá 
+automáticamente en tu navegador en http://localhost:3000
+
+═══════════════════════════════════════════════════════════════

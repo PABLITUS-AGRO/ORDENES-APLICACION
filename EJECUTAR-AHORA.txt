@@ -1,0 +1,106 @@
+═══════════════════════════════════════════════════════════════
+  ⚡ EJECUTAR LA APLICACIÓN AHORA - PASO A PASO
+═══════════════════════════════════════════════════════════════
+
+🎯 MÉTODO MÁS FÁCIL (Recomendado)
+──────────────────────────────────
+
+1. Cierra Cursor completamente (cierra la ventana)
+
+2. Abre el Explorador de Archivos de Windows
+
+3. Navega a esta carpeta:
+   C:\Users\Usuario\Google Drive\AGRO\MI APP AGRICOLA\
+   gestor-COLABORATIVO de-órdenes-de-trabajo-agrícola V1.22
+
+4. Haz clic DERECHO en un espacio vacío de la carpeta
+
+5. Selecciona "Abrir en Terminal" o "Abrir en PowerShell"
+
+6. En la ventana negra que se abre, escribe esto y presiona Enter:
+
+   node --version
+
+   Si ves un número (como v20.11.0), ¡funciona! Continúa.
+   Si ves un error, reinicia tu computadora y vuelve aquí.
+
+7. Ahora escribe esto (puede tardar unos minutos):
+
+   npm install
+
+   Espera a que termine. Verás muchas líneas pasando. Es normal.
+
+8. Cuando termine, escribe:
+
+   npm run dev
+
+9. ¡Listo! Tu aplicación se abrirá en el navegador automáticamente.
+
+───────────────────────────────────────────────────────────────
+
+🎯 MÉTODO ALTERNATIVO (Desde Cursor)
+─────────────────────────────────────
+
+1. En Cursor, presiona: Ctrl + `  (Ctrl + la tecla del acento grave)
+   Esto abre la terminal en la parte de abajo.
+
+2. Si la terminal no detecta Node.js, CIÉRRALA y:
+   - Ve al menú Terminal → Nueva Terminal
+   - O reinicia Cursor completamente
+
+3. En la terminal, escribe estos comandos uno por uno:
+
+   node --version
+   (debe mostrar un número de versión)
+
+   npm install
+   (espera a que termine)
+
+   npm run dev
+   (esto inicia tu aplicación)
+
+───────────────────────────────────────────────────────────────
+
+📝 EXPLICACIÓN SIMPLE
+──────────────────────
+
+¿Qué hace cada comando?
+
+• node --version
+  → Verifica que Node.js esté instalado
+
+• npm install
+  → Descarga todas las herramientas que necesita tu app
+  → Solo necesitas hacerlo UNA VEZ
+
+• npm run dev
+  → Inicia tu aplicación
+  → La terminal debe quedarse abierta mientras la app corre
+
+───────────────────────────────────────────────────────────────
+
+🆘 SI ALGO FALLA
+─────────────────
+
+Error: "node no se reconoce"
+→ Cierra la terminal y abre una nueva
+→ Si sigue igual, reinicia tu computadora
+
+Error: "npm no se reconoce"
+→ Mismo problema, cierra y abre nueva terminal
+
+La app no se abre en el navegador:
+→ Abre tu navegador manualmente
+→ Ve a: http://localhost:3000
+
+───────────────────────────────────────────────────────────────
+
+💡 CONSEJO
+──────────
+
+Una vez que funcione la primera vez, las siguientes veces solo necesitas:
+1. Abrir terminal en la carpeta
+2. Escribir: npm run dev
+3. ¡Listo!
+
+═══════════════════════════════════════════════════════════════

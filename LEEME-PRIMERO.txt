@@ -1,0 +1,73 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║        🚀 INSTRUCCIONES PARA EJECUTAR TU APLICACIÓN         ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Hola! 👋
+
+Tu aplicación está lista, pero necesitas ejecutarla desde una TERMINAL.
+
+═══════════════════════════════════════════════════════════════
+
+🎯 LO MÁS IMPORTANTE QUE DEBES SABER:
+
+1. CURSOR es solo un editor (como Word)
+   → Te permite ver y editar código
+   → NO ejecuta aplicaciones directamente
+
+2. NODE.JS es el programa que hace funcionar tu app
+   → Ya lo instalaste ✅
+   → Pero necesitas usarlo desde una TERMINAL
+
+3. TERMINAL es una ventana negra donde escribes comandos
+   → Es como darle instrucciones a tu computadora
+   → Es donde ejecutarás tu aplicación
+
+═══════════════════════════════════════════════════════════════
+
+⚡ MÉTODO MÁS FÁCIL (3 pasos):
+
+PASO 1: Abre el Explorador de Archivos
+────────────────────────────────────────
+• Ve a esta carpeta:
+  C:\Users\Usuario\Google Drive\AGRO\MI APP AGRICOLA\
+  gestor-COLABORATIVO de-órdenes-de-trabajo-agrícola V1.22
+
+PASO 2: Abre Terminal desde ahí
+─────────────────────────────────
+• Haz clic DERECHO en un espacio vacío
+• Selecciona "Abrir en Terminal" o "Abrir en PowerShell"
+• Se abrirá una ventana negra
+
+PASO 3: Ejecuta estos comandos
+───────────────────────────────
+Escribe esto y presiona Enter después de cada línea:
+
+   npm install
+   (espera 2-5 minutos la primera vez)
+
+   npm run dev
+   (esto inicia tu aplicación)
+
+¡Listo! Tu aplicación se abrirá en el navegador.
+
+═══════════════════════════════════════════════════════════════
+
+📚 ARCHIVOS DE AYUDA:
+
+• EJECUTAR-AHORA.txt     → Instrucciones paso a paso
+• GUIA-VISUAL.md         → Guía visual detallada
+• iniciar.bat            → Script automático (doble clic)
+
+═══════════════════════════════════════════════════════════════
+
+❓ ¿NECESITAS AYUDA?
+
+Si algo no funciona, dime:
+1. Qué mensaje de error ves (cópialo completo)
+2. En qué paso te quedaste
+
+¡Te ayudo a solucionarlo! 😊
+
+═══════════════════════════════════════════════════════════════

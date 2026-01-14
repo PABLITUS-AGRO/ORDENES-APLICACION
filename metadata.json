@@ -1,0 +1,8 @@
+
+{
+  "name": "Gestor de Órdenes de Trabajo Agrícola",
+  "description": "Una aplicación para crear, gestionar y seguir el progreso de órdenes de trabajo para la aplicación de fitosanitarios en el sector agrícola. Permite definir lotes, productos, dosis y seguir el estado de cada orden desde su emisión hasta su finalización.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
